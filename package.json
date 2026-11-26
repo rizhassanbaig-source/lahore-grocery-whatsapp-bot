@@ -1,0 +1,17 @@
+{
+  "name": "lahore-grocery-whatsapp-agent",
+  "version": "1.0.0",
+  "description": "Dual-mode WhatsApp AI Order Agent (Retailer Mode first) with Gemini, Meta WhatsApp Cloud API, and Google Sheets sync",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "googleapis": "^144.0.0",
+    "@google/genai": "^0.1.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
